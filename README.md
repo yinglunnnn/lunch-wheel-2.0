@@ -1,7 +1,7 @@
 # 今天吃什麼？智慧決策轉盤 2.0 (Lunch Roulette 2.0)
 
 * **線上互動網頁 (GitHub Pages)**：[點擊開啟智慧決策轉盤 2.0](https://yinglunnnn.github.io/lunch-wheel-2.0/)
-* **專案介紹與 Demo 影片 (YouTube)**：[觀看完整功能影片展示]([])
+* **專案介紹與 Demo 影片 (YouTube)**：[觀看完整功能影片展示](https://youtu.be/1jaR69JOfag?si=PjTCss5kLnvxpiir)
 
 ---
 
